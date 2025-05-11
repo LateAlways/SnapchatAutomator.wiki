@@ -24,6 +24,7 @@ for(const contact of contacts) {
 > Sends 10 snaps to everyone
 ```js
 await SnapchatAutomation.sendSnap([], SnapchatAutomation.NameListType.BLACKLIST, 10);
+```
 
 ## Send 3 snaps to all but John
 > Send 3 snaps to all but contacts except for any named "John"
