@@ -32,3 +32,11 @@ await SnapchatAutomation.sendSnap([], SnapchatAutomation.NameListType.BLACKLIST,
 await SnapchatAutomation.sendSnap(["John"], SnapchatAutomation.NameListType.BLACKLIST, 3);
 ```
 
+## Send a snap individually
+> Sends a snap individually to all contacts.
+```js
+let contacts = await SnapchatAutomation.getContacts(); // Contact[]
+for(const contact of contacts) {
+    await contact.sendSnap(1);
+}
+```
