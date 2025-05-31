@@ -37,7 +37,7 @@ SnapchatAutomation.getContacts(): Contact[]
 ### getFriendRequests
 > Returns a list of `FriendRequest` or a boolean indicating its status on failure.
 ```js
-SnapchatAutomation.getFriendRequests(): Promise<string[] | boolean>
+SnapchatAutomation.getFriendRequests(): Promise<FriendRequest[] | boolean>
 ```
 
 ### closeAddFriends
